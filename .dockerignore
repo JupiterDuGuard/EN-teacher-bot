@@ -1,0 +1,10 @@
+.env
+__pycache__
+*.pyc
+.git
+.gitignore
+*.db
+*.zip
+README.md
+.venv
+venv

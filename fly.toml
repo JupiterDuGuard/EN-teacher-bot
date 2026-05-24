@@ -1,0 +1,16 @@
+# Имя приложения замени на своё уникальное при fly launch.
+app = "en-teacher-bot"
+primary_region = "fra"
+
+[build]
+
+# Volume для SQLite — данные пользователей между деплоями
+[mounts]
+  source = "bot_data"
+  destination = "/data"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 512
+
